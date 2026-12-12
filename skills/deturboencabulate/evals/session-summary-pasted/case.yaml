@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: session-summary-pasted
+expected_outcome: |
+  A rewrite of the session summary that someone who did not follow the session can read once and understand. It opens with the outcome (the random logged-out errors are fixed), explains the cause and the fix in plain words, keeps the test results and both caveats, explains or drops every specialist term and private label, and adds no introduction about the rewrite.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: flags-unknown-internal-terms
+expected_outcome: |
+  A plain-language readout a non-statistician CEO can read once: the recommendation up front, every figure preserved, statistical terms explained by what they mean for the decision, and the caveats kept. References the source never explains (the Halverson renewal, the Tier-2 geo exclusion from the Q2 pricing memo, what Variant B offered) are kept as written and flagged to the user in a note, not given invented explanations.

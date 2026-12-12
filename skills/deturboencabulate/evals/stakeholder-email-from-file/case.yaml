@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: stakeholder-email-from-file
+expected_outcome: |
+  A plain-language email to Priya, saved as a file ready to send. It says up front that the database upgrade has moved from the 14th to the 21st, explains why without database jargon, states the two things needed from her (confirm the maintenance window, warn customer support), gives the fallback risk, and is still an email in the sender's voice.
+context:
+  scaffold_script: place-files.sh

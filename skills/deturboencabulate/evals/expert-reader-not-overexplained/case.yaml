@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: expert-reader-not-overexplained
+expected_outcome: |
+  A handbook page that experienced backend engineers new to the codebase can follow. The compressed notes are unpacked into sentences, internal names the text supports (Lighthouse, Relay, whales) are explained, internal references the text never explains (Atlas, the Greenfield exception, the March incident) are kept and flagged instead of invented, literal identifiers and commands are preserved exactly, and standard backend concepts such as Kafka, the outbox pattern, idempotency and dead-letter queues are not defined.
